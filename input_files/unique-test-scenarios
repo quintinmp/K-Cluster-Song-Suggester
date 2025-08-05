@@ -1,0 +1,5 @@
+Test1: gradle run -q --args="'input_files/song-test1-500songs' 'input_files/rating-test1-20users' 'output_files/outputtest-test1' '10' '3'"
+Test2: gradle run -q --args="'input_files/song-test2-5000songs' 'input_files/rating-test2-3000users' 'output_files/outputtest-test2' '10' '3'"
+Test3: gradle run -q --args="'input_files/song-test3-50songs' 'input_files/rating-test3-100users' 'output_files/outputtest-test3' '5' '3'"
+Test4: gradle run -q --args="'input_files/song-test4-10songs' 'input_files/rating-test4-200users' 'output_files/outputtest-test4' '3' '3'"
+Test5: gradle run -q --args="'input_files/song-test5-50songs' 'input_files/rating-test5-50users' 'output_files/outputtest-test5' '5' '3'"
